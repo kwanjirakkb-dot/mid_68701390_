@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <!-- Bootstrap 5 CDN -->
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div id="menu-container"></div>
+
+  <div class="d-flex justify-content-center align-items-center vh-100">
+    <div class=" " style="width: 450px; border-radius: 30px;">
+      <h3 class="display-5 text-center">Register</h3>
+      <form>
+        <div class="mb-3">
+            <label for="name" class="form-label">Full Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter name" required>
+
+        <div class="mb-3">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="text" class="form-control" id="email" placeholder="Enter email address" required>
+
+        <div class="mb-3">
+            <label for="phone number" class="form-label">Phone Number</label>
+            <input type="phone number" class="form-control" id="phone number" placeholder="Enter phone number" required>
+
+        <div class="mb-3">
+          <label for="course" class="form-label">Select Course</label>
+          <select class="form-select" id="course">
+          <option selected disabled>Select Course</option>
+          <option>course 1</option>
+          <option>course 2</option>
+          <option>course 3</option>
+          <option>course 4</option>
+          <option>course 5</option>
+          <option>course 6</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Register</button>
+        <div class="text-center mt-3"></div>
+      </form>
+    </div>
+  </div>
+
+
+</body>
+</html>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/menu.js"></script>
